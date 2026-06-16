@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Black Street Automation — Automate your business with the power of AI. Save time, reduce costs, and scale smarter."
+    />
+    <title>Black Street Automation — Automate Your Business with AI</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <!-- ══════════════════════════════════════
+         SPLASH SCREEN — shows on first load
+    ══════════════════════════════════════ -->
+    <div id="splash-screen">
+      <canvas id="splash-canvas"></canvas>
+      <div class="splash-center">
+        <div class="splash-orb"></div>
+        <img src="public/logo.jpg" alt="Black Street Automation" class="splash-logo">
+        <p class="splash-text">BLACK STREET AUTOMATION</p>
+        <p class="splash-init">Initializing AI Systems...</p>
+      </div>
+    </div>
+
+    <!-- Navbar -->
+    <header>
+      <nav id="main-nav">
+        <!-- Logo -->
+        <div class="nav-logo">
+          <img
+            src="public/logo.jpg"
+            alt="Black Street Automation"
+            height="40"
+          />
+        </div>
+
+        <!-- Nav Links -->
+        <ul class="nav-links">
+          <li><a href="#home" id="nav-home">Home</a></li>
+          <li><a href="#services" id="nav-services">Services</a></li>
+          <li><a href="#how-it-works" id="nav-how-it-works">How It Works</a></li>
+          <li><a href="#pricing" id="nav-pricing">Pricing</a></li>
+          <li><a href="#contact" id="nav-contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+
+      <!-- ══════════════════════════════════════
+           HERO SECTION
+      ══════════════════════════════════════ -->
+      <section id="home" class="hero-section">
+        <!-- Particle canvas background -->
+        <canvas id="hero-canvas" aria-hidden="true"></canvas>
+
+        <!-- Decorative gradient orbs -->
+        <div class="hero-orb hero-orb--violet" aria-hidden="true"></div>
+        <div class="hero-orb hero-orb--teal"   aria-hidden="true"></div>
+
+        <div class="container hero-container">
+          <div class="hero-content">
+            <div class="hero-badge reveal">
+              <span class="badge badge-teal">🤖 AI-Powered Automation</span>
+            </div>
+
+            <h1 class="hero-title reveal reveal-delay-1">
+              Automate Your Business.<br>
+              <span class="gradient-text">Scale Without Limits.</span>
+            </h1>
+
+            <p class="hero-subtitle reveal reveal-delay-2">
+              Black Street Automation builds custom AI systems that eliminate repetitive
+              work, cut operational costs, and free your team to focus on what matters most.
+            </p>
+
+            <div class="hero-actions reveal reveal-delay-3">
+              <a href="#contact" class="btn btn-primary btn-lg" id="hero-cta-primary">
+                Get a Free Consultation
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+              </a>
+              <a href="#how-it-works" class="btn btn-secondary btn-lg" id="hero-cta-secondary">
+                See How It Works
+              </a>
+            </div>
+
+            <!-- Social proof -->
+            <div class="hero-proof reveal reveal-delay-4">
+              <div class="proof-avatars" aria-label="Happy clients">
+                <div class="proof-avatar" style="background: linear-gradient(135deg,#6c63ff,#a78bfa);">J</div>
+                <div class="proof-avatar" style="background: linear-gradient(135deg,#00d4aa,#06b6d4);">M</div>
+                <div class="proof-avatar" style="background: linear-gradient(135deg,#f59e0b,#ef4444);">R</div>
+                <div class="proof-avatar" style="background: linear-gradient(135deg,#ec4899,#8b5cf6);">S</div>
+              </div>
+              <p class="proof-text">
+                <strong>50+ businesses</strong> already automated
+              </p>
+            </div>
+          </div>
+
+          <!-- Hero Visual: Digital Brain Video -->
+          <div class="hero-visual reveal reveal-delay-2" id="hero-video-wrap">
+            <div class="hero-video-container">
+              <video
+                id="hero-video"
+                src="public/digital brain technology.mp4"
+                autoplay
+                muted
+                loop
+                playsinline
+                aria-hidden="true"
+              ></video>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="hero-scroll-hint" aria-label="Scroll down">
+          <div class="scroll-mouse">
+            <div class="scroll-wheel"></div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- ══════════════════════════════════════
+           SERVICES SECTION
+      ══════════════════════════════════════ -->
+      <section id="services" class="services-section section-pad">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-label">What We Build</p>
+            <h2 class="section-title" style="font-size: var(--fs-5xl); margin-top: var(--space-4);">
+              Automation Services<br>
+              <span class="gradient-text">Tailored for You</span>
+            </h2>
+            <p class="section-subtitle" style="margin-top: var(--space-4);">
+              We design, build, and deploy end-to-end AI automation systems across
+              every core area of your business.
+            </p>
+          </div>
+
+          <div class="services-grid services-grid--2col" style="margin-top: var(--space-16);">
+
+            <!-- 1. n8n Workflows -->
+            <article class="service-card card reveal reveal-delay-1" id="service-n8n">
+              <div class="service-icon service-icon--pulse" style="--icon-clr: #00a8ff;">
+                <span aria-hidden="true" style="font-size: 1.75rem; line-height: 1;">⚡</span>
+              </div>
+              <h3 class="service-title">n8n Workflows</h3>
+              <p class="service-desc">
+                Custom automated workflows that connect your apps, APIs, and data sources
+                — running 24/7 without manual effort.
+              </p>
+              <ul class="service-features">
+                <li>✦ Multi-step automation</li>
+                <li>✦ API integrations</li>
+                <li>✦ Error handling &amp; retries</li>
+              </ul>
+            </article>
+
+            <!-- 2. AI Voice Agents -->
+            <article class="service-card card reveal reveal-delay-2" id="service-voice">
+              <div class="service-icon service-icon--pulse" style="--icon-clr: #00a8ff; animation-delay: 0.4s;">
+                <span aria-hidden="true" style="font-size: 1.75rem; line-height: 1;">🎙️</span>
+              </div>
+              <h3 class="service-title">AI Voice Agents</h3>
+              <p class="service-desc">
+                Intelligent voice bots that handle calls, qualify leads, and book
+                appointments — fully automated.
+              </p>
+              <ul class="service-features">
+                <li>✦ Natural language understanding</li>
+                <li>✦ 24/7 availability</li>
+                <li>✦ CRM integration</li>
+              </ul>
+            </article>
+
+            <!-- 3. GoHighLevel CRM -->
+            <article class="service-card card reveal reveal-delay-3" id="service-ghl">
+              <div class="service-icon service-icon--pulse" style="--icon-clr: #00a8ff; animation-delay: 0.8s;">
+                <span aria-hidden="true" style="font-size: 1.75rem; line-height: 1;">📊</span>
+              </div>
+              <h3 class="service-title">GoHighLevel CRM</h3>
+              <p class="service-desc">
+                Full GoHighLevel setup, automation funnels, and pipeline management
+                tailored to your business.
+              </p>
+              <ul class="service-features">
+                <li>✦ Pipeline automation</li>
+                <li>✦ Lead nurturing</li>
+                <li>✦ Sales funnel setup</li>
+              </ul>
+            </article>
+
+            <!-- 4. Agentic Automation -->
+            <article class="service-card card reveal reveal-delay-4" id="service-agentic">
+              <div class="service-icon service-icon--pulse" style="--icon-clr: #00a8ff; animation-delay: 1.2s;">
+                <span aria-hidden="true" style="font-size: 1.75rem; line-height: 1;">🤖</span>
+              </div>
+              <h3 class="service-title">Agentic Automation</h3>
+              <p class="service-desc">
+                Deploy autonomous AI agents that think, decide, and act on complex
+                multi-step business tasks.
+              </p>
+              <ul class="service-features">
+                <li>✦ Multi-agent systems</li>
+                <li>✦ Task planning &amp; execution</li>
+                <li>✦ Continuous learning</li>
+              </ul>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+
+
+
+
+      <!-- ══════════════════════════════════════
+           HOW IT WORKS SECTION
+      ══════════════════════════════════════ -->
+      <section id="how-it-works" class="hiw-section section-pad">
+        <div class="container">
+          <div class="section-header reveal" style="text-align:center; align-items:center;">
+            <p class="section-label">Our Process</p>
+            <h2 class="section-title" style="font-size: var(--fs-5xl); margin-top: var(--space-4);">
+              From Discovery to
+              <span class="gradient-text">Full Automation</span>
+            </h2>
+            <p class="section-subtitle" style="margin-top: var(--space-4); margin-inline: auto;">
+              A proven 4-step framework that takes you from idea to a running,
+              revenue-generating automation in weeks — not months.
+            </p>
+          </div>
+
+          <div class="hiw-steps" style="margin-top: var(--space-16);">
+
+            <div class="hiw-step reveal reveal-delay-1" id="step-discover">
+              <div class="hiw-step__number">
+                <span>01</span>
+              </div>
+              <div class="hiw-step__connector" aria-hidden="true"></div>
+              <div class="hiw-step__content">
+                <h3 class="hiw-step__title">Discovery Call</h3>
+                <p class="hiw-step__desc">
+                  We map your current workflows, identify the highest-leverage
+                  bottlenecks, and define exactly which processes to automate first.
+                </p>
+              </div>
+            </div>
+
+            <div class="hiw-step reveal reveal-delay-2" id="step-design">
+              <div class="hiw-step__number">
+                <span>02</span>
+              </div>
+              <div class="hiw-step__connector" aria-hidden="true"></div>
+              <div class="hiw-step__content">
+                <h3 class="hiw-step__title">Design & Build</h3>
+                <p class="hiw-step__desc">
+                  Our team architects and builds your custom automation system,
+                  connecting your tools, training your AI, and wiring every integration.
+                </p>
+              </div>
+            </div>
+
+            <div class="hiw-step reveal reveal-delay-3" id="step-launch">
+              <div class="hiw-step__number">
+                <span>03</span>
+              </div>
+              <div class="hiw-step__connector" aria-hidden="true"></div>
+              <div class="hiw-step__content">
+                <h3 class="hiw-step__title">Test & Launch</h3>
+                <p class="hiw-step__desc">
+                  We rigorously test every workflow end-to-end, then deploy live with
+                  you — ensuring everything runs flawlessly from day one.
+                </p>
+              </div>
+            </div>
+
+            <div class="hiw-step reveal reveal-delay-4" id="step-optimise">
+              <div class="hiw-step__number">
+                <span>04</span>
+              </div>
+              <div class="hiw-step__content">
+                <h3 class="hiw-step__title">Optimise & Scale</h3>
+                <p class="hiw-step__desc">
+                  Post-launch, we monitor performance, fine-tune AI models, and
+                  expand automations as your business grows.
+                </p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+
+      <!-- ══════════════════════════════════════
+           STATS / SOCIAL PROOF BAND
+      ══════════════════════════════════════ -->
+      <section id="stats" class="stats-section">
+        <div class="container">
+          <div class="stats-grid">
+
+            <div class="stat-item reveal reveal-delay-1">
+              <span class="stat-value gradient-text" data-counter="50" data-suffix="+">0+</span>
+              <span class="stat-label">Businesses Automated</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+
+            <div class="stat-item reveal reveal-delay-2">
+              <span class="stat-value gradient-text" data-counter="10000" data-suffix="+">0+</span>
+              <span class="stat-label">Hours Saved for Clients</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+
+            <div class="stat-item reveal reveal-delay-3">
+              <span class="stat-value gradient-text" data-counter="68" data-suffix="%">0%</span>
+              <span class="stat-label">Avg. Cost Reduction</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+
+            <div class="stat-item reveal reveal-delay-4">
+              <span class="stat-value gradient-text" data-counter="14" data-suffix=" days">0 days</span>
+              <span class="stat-label">Avg. Time to First Automation</span>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+
+      <!-- ══════════════════════════════════════
+           PRICING SECTION
+      ══════════════════════════════════════ -->
+      <section id="pricing" class="pricing-section section-pad">
+        <div class="container">
+          <div class="section-header reveal" style="text-align:center; align-items:center;">
+            <p class="section-label">Transparent Pricing</p>
+            <h2 class="section-title" style="font-size: var(--fs-5xl); margin-top: var(--space-4);">
+              Simple Plans,
+              <span class="gradient-text">Real Results</span>
+            </h2>
+            <p class="section-subtitle" style="margin-top: var(--space-4); margin-inline: auto;">
+              No hidden fees. No lock-in contracts. Choose the plan that fits your stage.
+            </p>
+          </div>
+
+          <div class="pricing-grid" style="margin-top: var(--space-16);">
+
+            <!-- Starter -->
+            <article class="pricing-card card reveal reveal-delay-1" id="plan-starter">
+              <div class="pricing-card__badge">Starter</div>
+              <div class="pricing-card__price">
+                <span class="price-currency">$</span>
+                <span class="price-amount">997</span>
+                <span class="price-period">/project</span>
+              </div>
+              <p class="pricing-card__desc">Perfect for solopreneurs and small teams ready to automate one core process.</p>
+              <ul class="pricing-features">
+                <li><span class="check-icon">✓</span> 1 automation workflow</li>
+                <li><span class="check-icon">✓</span> Up to 3 tool integrations</li>
+                <li><span class="check-icon">✓</span> 14-day build time</li>
+                <li><span class="check-icon">✓</span> 30-day post-launch support</li>
+                <li class="muted"><span class="x-icon">✕</span> AI agent / chatbot</li>
+                <li class="muted"><span class="x-icon">✕</span> Ongoing optimisation</li>
+              </ul>
+              <a href="#contact" class="btn btn-outline btn-lg" id="cta-starter" style="width:100%; margin-top: var(--space-8);">Get Started</a>
+            </article>
+
+            <!-- Growth — Featured -->
+            <article class="pricing-card pricing-card--featured card reveal reveal-delay-2" id="plan-growth">
+              <div class="pricing-card__popular">Most Popular</div>
+              <div class="pricing-card__badge" style="color: var(--clr-accent-secondary);">Growth</div>
+              <div class="pricing-card__price">
+                <span class="price-currency">$</span>
+                <span class="price-amount">2,497</span>
+                <span class="price-period">/project</span>
+              </div>
+              <p class="pricing-card__desc">Ideal for growing businesses that need a full automation stack with AI.</p>
+              <ul class="pricing-features">
+                <li><span class="check-icon">✓</span> Up to 5 automation workflows</li>
+                <li><span class="check-icon">✓</span> Unlimited tool integrations</li>
+                <li><span class="check-icon">✓</span> AI agent or chatbot included</li>
+                <li><span class="check-icon">✓</span> 21-day build time</li>
+                <li><span class="check-icon">✓</span> 60-day post-launch support</li>
+                <li><span class="check-icon">✓</span> Monthly performance review</li>
+              </ul>
+              <a href="#contact" class="btn btn-primary btn-lg" id="cta-growth" style="width:100%; margin-top: var(--space-8);">Start Growing</a>
+            </article>
+
+            <!-- Enterprise -->
+            <article class="pricing-card card reveal reveal-delay-3" id="plan-enterprise">
+              <div class="pricing-card__badge">Enterprise</div>
+              <div class="pricing-card__price">
+                <span class="price-amount" style="font-size: var(--fs-3xl);">Custom</span>
+              </div>
+              <p class="pricing-card__desc">For established businesses needing a fully bespoke, end-to-end AI automation system.</p>
+              <ul class="pricing-features">
+                <li><span class="check-icon">✓</span> Unlimited workflows</li>
+                <li><span class="check-icon">✓</span> Custom AI model fine-tuning</li>
+                <li><span class="check-icon">✓</span> Dedicated automation engineer</li>
+                <li><span class="check-icon">✓</span> Priority build & support</li>
+                <li><span class="check-icon">✓</span> Ongoing retainer option</li>
+                <li><span class="check-icon">✓</span> Quarterly strategy sessions</li>
+              </ul>
+              <a href="#contact" class="btn btn-secondary btn-lg" id="cta-enterprise" style="width:100%; margin-top: var(--space-8);">Book a Call</a>
+            </article>
+
+          </div>
+
+          <p class="pricing-note reveal" style="text-align:center; margin-top: var(--space-8); color: var(--clr-text-muted);">
+            Not sure which plan fits? <a href="#contact" style="color: var(--clr-accent-primary);">Let's talk</a> — we'll recommend the best fit for your business.
+          </p>
+        </div>
+      </section>
+
+
+      <!-- ══════════════════════════════════════
+           CONTACT SECTION
+      ══════════════════════════════════════ -->
+      <section id="contact" class="contact-section section-pad">
+        <div class="container">
+          <div class="contact-inner">
+
+            <!-- Left: copy -->
+            <div class="contact-copy reveal">
+              <p class="section-label">Get In Touch</p>
+              <h2 class="section-title" style="font-size: var(--fs-4xl); margin-top: var(--space-4);">
+                Ready to Automate<br>
+                <span class="gradient-text">Your Business?</span>
+              </h2>
+              <p class="section-subtitle" style="margin-top: var(--space-4);">
+                Book a free 30-minute discovery call and we'll show you exactly
+                what can be automated in your business — and how much time and
+                money you'll save.
+              </p>
+
+              <div class="contact-details" style="margin-top: var(--space-8);">
+                <a href="mailto:hello@blackstreetautomation.com" class="contact-link" id="contact-email">
+                  <span class="contact-link__icon">✉</span>
+                  hello@blackstreetautomation.com
+                </a>
+                <a href="https://calendly.com" target="_blank" rel="noopener noreferrer" class="contact-link" id="contact-calendly">
+                  <span class="contact-link__icon">📅</span>
+                  Book a free call on Calendly
+                </a>
+              </div>
+            </div>
+
+            <!-- Right: form -->
+            <div class="contact-form-wrap reveal reveal-delay-2">
+              <form class="contact-form card" id="contact-form" novalidate>
+                <h3 class="contact-form__title">Send Us a Message</h3>
+
+                <div class="form-group">
+                  <label for="contact-name">Full Name</label>
+                  <input
+                    type="text"
+                    id="contact-name"
+                    name="name"
+                    placeholder="John Smith"
+                    autocomplete="name"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-email-input">Email Address</label>
+                  <input
+                    type="email"
+                    id="contact-email-input"
+                    name="email"
+                    placeholder="john@company.com"
+                    autocomplete="email"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-business">Business / Industry</label>
+                  <input
+                    type="text"
+                    id="contact-business"
+                    name="business"
+                    placeholder="e.g. E-commerce, Real Estate, SaaS"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-message">What do you want to automate?</label>
+                  <textarea
+                    id="contact-message"
+                    name="message"
+                    rows="4"
+                    placeholder="Tell us about your biggest time-consuming tasks..."
+                    required
+                  ></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-lg" id="contact-submit" style="width:100%;">
+                  Send Message
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5"/></svg>
+                </button>
+              </form>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+
+    <!-- ══════════════════════════════════════
+         FOOTER
+    ══════════════════════════════════════ -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+
+          <div class="footer-brand">
+            <p class="footer-tagline">
+              Helping businesses work smarter<br>with the power of AI automation.
+            </p>
+            <div class="footer-socials">
+              <a href="#" class="footer-social" id="footer-linkedin" aria-label="LinkedIn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </a>
+              <a href="#" class="footer-social" id="footer-twitter" aria-label="Twitter / X">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              </a>
+              <a href="#" class="footer-social" id="footer-instagram" aria-label="Instagram">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <div class="footer-nav__col">
+              <h4 class="footer-nav__heading">Services</h4>
+              <ul>
+                <li><a href="#service-n8n">n8n Workflows</a></li>
+                <li><a href="#service-voice">AI Voice Agents</a></li>
+                <li><a href="#service-ghl">GoHighLevel CRM</a></li>
+                <li><a href="#service-agentic">Agentic Automation</a></li>
+              </ul>
+            </div>
+            <div class="footer-nav__col">
+              <h4 class="footer-nav__heading">Company</h4>
+              <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#contact">Contact</a></li>
+              </ul>
+            </div>
+          </nav>
+
+        </div>
+
+        <div class="footer-bottom">
+          <p class="footer-copy">
+            &copy; <span id="footer-year">2025</span> Black Street Automation. All rights reserved.
+          </p>
+          <div class="footer-legal">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+  </body>
+</html>
